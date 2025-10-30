@@ -15,7 +15,7 @@ This class tests all our form validation and checks whether signup throws errors
 
 **Recent Run for Backend CI -** https://github.com/CSCI-40500-Fall-2025/project-project-10/actions/runs/18928150016
 
-### Section of README For Badges
+### Section of README For Testing Badge
 
 https://github.com/CSCI-40500-Fall-2025/project-project-10/blob/cf617fd95ef894e7f01616c2a7601080194d5153/README.md#testing-status
 
