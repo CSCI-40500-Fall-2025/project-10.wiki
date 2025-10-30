@@ -9,6 +9,13 @@ This class tests all our filters and is a great front end test to make sure all 
 
 ### BACKEND TESTS
 
+**Test 2** - 
+
+
+### Section of README For Badges
+
+https://github.com/CSCI-40500-Fall-2025/project-project-10/blob/cf617fd95ef894e7f01616c2a7601080194d5153/README.md#testing-status
+
 
 
 
