@@ -1,6 +1,6 @@
 # Defensive Programming Examples
 
-I added 7 different types of input validation to my signup form:
+We added 7 different types of input validation to the signup form:
 
 1. Name validation
 2. Age validation with range checks
