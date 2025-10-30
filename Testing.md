@@ -4,7 +4,7 @@
 
 This class tests all our filters and is a great front end test to make sure all our filters are working as they should.
 
-**Recent Run for Frontend CI: ** https://github.com/CSCI-40500-Fall-2025/project-project-10/actions/runs/18927283418/job/54036768094
+**Recent Run for Frontend CI:** https://github.com/CSCI-40500-Fall-2025/project-project-10/actions/runs/18927283418/job/54036768094
 
 
 ### BACKEND TEST CLASS
@@ -13,6 +13,7 @@ This class tests all our filters and is a great front end test to make sure all 
 
 This class tests all our form validation and checks whether signup throws errors in proper spots as well as accepts valid entries into signup.
 
+**Recent Run for Backend CI -** https://github.com/CSCI-40500-Fall-2025/project-project-10/actions/runs/18928150016
 
 ### Section of README For Badges
 
