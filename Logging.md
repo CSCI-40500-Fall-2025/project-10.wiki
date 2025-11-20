@@ -33,6 +33,10 @@ This CI under "Verify Build Ouput Exists" shows that our backend actually exists
 
 https://vercel.com/taf0711s-projects/project-10/logs
 
+# Example of What You Should See
+
+<img width="300" height="100" alt="Screenshot 2025-11-19 at 9 57 08 PM" src="https://github.com/user-attachments/assets/7d47813b-fe8f-4472-a23d-eaf3599728ce" />
+
 
 
 
