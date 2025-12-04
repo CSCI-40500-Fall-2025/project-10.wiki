@@ -16,4 +16,4 @@ It performs well. On initial load, it recommends the apartment that has good spa
 
 # Enhancements
 
-It should definetely respond to filters in the future, where users can adjust filters on what they are looking for and the component can react based on these filters and not a system prompt that renders on initial load and asks for the best apartment just in terms of space and cost country wide.
+It should definitely respond to filters in the future, where users can adjust filters on what they are looking for and the component can react based on these filters and not a system prompt that renders on initial load and asks for the best apartment just in terms of space and cost country wide. This should only respond after the filters are fixed and the user is done with putting in their desired parameters for search.
