@@ -7,13 +7,13 @@ We did number 1: _"We discussed that foundation models typically only generate a
 This enhanced component helps users because once a location is selected, it is a section where it suggests the user things to do in that location. Also, we enhanced our previous component because we have it respond to filters, so to prevent it from over calling API we set a cool down with debounce. It calls the function only if the last time we called it was over 2 seconds ago. This new component helps users because it shows them a location according to their saved filters and things to do in that specific city to help the user decide if the location is a good fit for them or not.
 **Disclaimer**: There is a rate limit of 5 so don't spam the AI calls, but you will need to select a location for the new component to work.
 
-New Things To Do In Location Logic: https://github.com/CSCI-40500-Fall-2025/project-10/commit/0b9674ee7b6bc7985bea8968dcbac82e576b9c44#diff-0ff739d2e286ed5e04df42275c6db1c4b41510ef29b40c1124fb0c2f29d84b5dR20-R28
+New Things To Do In Location Logic: https://github.com/CSCI-40500-Fall-2025/project-10/blob/0b9674ee7b6bc7985bea8968dcbac82e576b9c44/client/src/components/LocationRecs.tsx#L20-L36
 
 # How Enhancement Differs
 
 This differs because this time, we have the component suggest things to do in the city after this information is given by the user. We also have a cool down to disallow spamming use our API on small filter changes, and now together we have a location suggested based on filters and things to do in that city to check for fit with the user.
 
-Debounce Logic (Buffer for 2 seconds) - https://github.com/CSCI-40500-Fall-2025/project-10/commit/0b9674ee7b6bc7985bea8968dcbac82e576b9c44#diff-0ff739d2e286ed5e04df42275c6db1c4b41510ef29b40c1124fb0c2f29d84b5dR43
+Debounce Logic (Buffer for 2 seconds) - https://github.com/CSCI-40500-Fall-2025/project-10/blob/0b9674ee7b6bc7985bea8968dcbac82e576b9c44/client/src/components/LocationRecs.tsx#L43
 
 # How We Integrated The Component
 
